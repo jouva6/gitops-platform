@@ -9,6 +9,6 @@ resources:
 
 replicas:
   - name: frontend
-    count: 2
+    count: 3
   - name: api
     count: 2
